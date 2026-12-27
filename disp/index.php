@@ -214,7 +214,7 @@ output_item_dpsection("&sect; 27. <SA>svAdayaH</SA>",365,TRUE);
 output_item_dpsection("&sect; 28. <SA>tudAdayaH</SA>",366,TRUE);
 output_item_dpsection("&sect; 29. <SA>ruDAdayaH</SA>",368,TRUE);
 output_item_dpsection("&sect; 30. <SA>tanAdayaH</SA>",369,TRUE);
-output_item_dpsection("&sect; 31. <SA>vraTAdayaH</SA>",369,TRUE);
+output_item_dpsection("&sect; 31. <SA>kryAdayaH</SA>",369,TRUE);
 output_item_dpsection("&sect; 32. <SA>curAdayaH parasmEpadinaH</SA>",371,TRUE);
 output_item_dpsection("&sect; 33. <SA></SA>",374,TRUE);
 output_item_dpsection("&sect; 34. <SA>ADfzAdvA</SA>",376,TRUE);
